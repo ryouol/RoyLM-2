@@ -1,0 +1,26 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data + tokenizer artifacts (generated)
+data/tinystories/*.txt
+data/tinystories/*.bin
+data/tinystories/tokenizer.json
+data/tinystories/meta.json
+
+# Checkpoints, logs, generated samples (large / regenerated)
+checkpoints/**/*.pt
+logs/*.csv
+samples/**/*.txt
+
+# Editor / logs
+.vscode/
+.idea/
+*.log
+
+# Visualization PNGs are committed so they render in the README
+!viz_*.png
